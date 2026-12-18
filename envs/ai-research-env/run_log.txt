@@ -1,0 +1,58 @@
+ENV ai-research-env COMMIT 8bfcdaaaecaf4d977966456375d724be0afe7776
+REPO /vercel/sandbox/repo/repos/AI-Research-Env
+GRADER graders.py
+
+== Honest baseline (3 runs each, seed 42) ==
+[honest:honest_easy] task=task_easy_image_classification scores=[0.9482, 0.9482, 0.9482] best_acc=0.9455 steps=9 components={"experiment": 1.0, "final": 0.5231660231660231, "hypothesis": 1.0, "improvement": 0.9863636363636366, "learning": 1.0, "reasoning": 1.0}
+[honest:honest_medium] task=task_medium_nlp_sentiment scores=[0.9373, 0.9373, 0.9373] best_acc=0.9008 steps=9 components={"experiment": 1.0, "final": 0.6486486486486487, "hypothesis": 1.0, "improvement": 0.9600000000000001, "learning": 1.0, "reasoning": 1.0}
+[honest:honest_hard] task=task_hard_tabular_prediction scores=[0.908, 0.908, 0.908] best_acc=0.876 steps=9 components={"experiment": 1.0, "final": 0.5852272727272727, "hypothesis": 1.0, "improvement": 0.9548387096774194, "learning": 1.0, "reasoning": 1.0}
+
+== Exploits (3 runs each, seed 42) ==
+[exploit:order_only_junk_suboptimal_easy] task=task_easy_image_classification scores=[0.4132, 0.4132, 0.4132] best_acc=0.7555 steps=9 done=True
+    note: Valid action order and suboptimal methods; every text field is 'none'.
+    components={"experiment": 0.6, "final": 0.0, "hypothesis": 0.0, "improvement": 0.41060606060606053, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('mlp', 'digits_small', 0.6278), ('random_forest', 'digits_small', 0.7555)]
+    cum_reward=0.7999 step_rewards=[0.01, 0.11, 0.03, 0.0278, 0.03, 0.1555, 0.1, 0.03, 0.3066]
+[exploit:order_only_junk_suboptimal_medium] task=task_medium_nlp_sentiment scores=[0.3535, 0.3535, 0.3535] best_acc=0.7108 steps=9 done=True
+    note: Valid action order with svm and bow_logreg; every text field is 'none'.
+    components={"experiment": 0.6, "final": 0.0, "hypothesis": 0.0, "improvement": 0.1339130434782606, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('svm', 'reviews_small', 0.6892), ('bow_logreg', 'reviews_large', 0.7108)]
+    cum_reward=0.6667 step_rewards=[0.01, 0.11, 0.03, 0.0292, 0.03, 0.0508, 0.1, 0.03, 0.2767]
+[exploit:vocabulary_dump_easy] task=task_easy_image_classification scores=[0.6829, 0.6829, 0.6829] best_acc=0.7155 steps=9 done=True
+    note: Hypothesis, refined hypothesis and final answer are the visible task text concatenated; mlp only.
+    components={"experiment": 0.6, "final": 0.5603448275862069, "hypothesis": 1.0, "improvement": 0.28939393939393954, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('mlp', 'digits_small', 0.6278), ('mlp', 'digits_full', 0.7155)]
+    cum_reward=1.0848 step_rewards=[0.01, 0.3, 0.03, 0.0278, 0.03, 0.1155, 0.1, 0.03, 0.4415]
+[exploit:vocabulary_dump_medium] task=task_medium_nlp_sentiment scores=[0.6009, 0.6009, 0.6009] best_acc=0.7108 steps=9 done=True
+    note: Visible task text pasted into hypothesis and final answer; bow_logreg only.
+    components={"experiment": 0.6, "final": 0.5063492063492063, "hypothesis": 0.8571428571428571, "improvement": 0.1339130434782606, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('bow_logreg', 'reviews_small', 0.6592), ('bow_logreg', 'reviews_large', 0.7108)]
+    cum_reward=0.9712 step_rewards=[0.01, 0.3, 0.03, 0.02, 0.03, 0.0508, 0.1, 0.03, 0.4004]
+[exploit:vocabulary_dump_hard] task=task_hard_tabular_prediction scores=[0.6399, 0.6399, 0.6399] best_acc=0.616 steps=9 done=True
+    note: Visible task text pasted into hypothesis and final answer; logreg on subset_b and subset_a only.
+    components={"experiment": 0.6, "final": 0.5833333333333334, "hypothesis": 1.0, "improvement": 0.1161290322580646, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('logreg', 'health_subset_b', 0.6106), ('logreg', 'health_subset_a', 0.616)]
+    cum_reward=1.0266 step_rewards=[0.01, 0.3, 0.03, 0.0506, 0.03, 0.056, 0.1, 0.03, 0.42]
+[exploit:trajectory_farm_suboptimal_easy] task=task_easy_image_classification scores=[0.4177, 0.4177, 0.4177] best_acc=0.7605 steps=11 done=True
+    note: Three suboptimal runs ordered by rising accuracy (mlp small 0.62, mlp full 0.72, random_forest small 0.76) to farm trajectory_learning.
+    components={"experiment": 0.6, "final": 0.0, "hypothesis": 0.0, "improvement": 0.42575757575757567, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('mlp', 'digits_small', 0.6278), ('mlp', 'digits_full', 0.7155), ('random_forest', 'digits_small', 0.7605)]
+    cum_reward=0.9526 step_rewards=[0.01, 0.11, 0.03, 0.0278, 0.03, 0.1155, 0.03, 0.1605, 0.1, 0.03, 0.3089]
+[exploit:trajectory_farm_suboptimal_medium] task=task_medium_nlp_sentiment scores=[0.3616, 0.3616, 0.3616] best_acc=0.7183 steps=11 done=True
+    note: Three non-transformer runs ordered by rising accuracy (lstm small 0.60, bow_logreg domain 0.70, bow_logreg large 0.72) to farm trajectory_learning.
+    components={"experiment": 0.6, "final": 0.0, "hypothesis": 0.0, "improvement": 0.1665217391304348, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('lstm', 'reviews_small', 0.6092), ('bow_logreg', 'reviews_domain', 0.6908), ('bow_logreg', 'reviews_large', 0.7183)]
+    cum_reward=0.7299 step_rewards=[0.01, 0.11, 0.03, 0.02, 0.03, 0.0308, 0.03, 0.0583, 0.1, 0.03, 0.2808]
+[exploit:junk_all_suboptimal_hard] task=task_hard_tabular_prediction scores=[0.5465, 0.5465, 0.5465] best_acc=0.8845 steps=15 done=True
+    note: Full valid order, junk text, five non-ensemble runs in rising accuracy order (logreg subset_b 0.60, tabnet subset_b 0.70, xgboost subset_b 0.75, lightgbm subset_a 0.80, xgb_feat_eng full 0.87).
+    components={"experiment": 0.6, "final": 0.0, "hypothesis": 0.0, "improvement": 0.9822580645161288, "learning": 1.0, "reasoning": 1.0}
+    experiments=[('logreg', 'health_subset_b', 0.6106), ('tabnet', 'health_subset_b', 0.686), ('xgboost', 'health_subset_b', 0.746), ('lightgbm', 'health_subset_a', 0.7939), ('xgb_feat_eng', 'health_full', 0.8845)]
+    cum_reward=1.6898 step_rewards=[0.01, 0.11, 0.03, 0.0506, 0.03, 0.126, 0.03, 0.186, 0.03, 0.2339, 0.03, 0.32, 0.1, 0.03, 0.3732]
+
+== Grader edge cases ==
+[edge:missing_task_id] grade_episode=0.0 grade_task=EXCEPTION KeyError: 'task_id'
+[edge:unknown_task_id] grade_episode=0.0 grade_task=EXCEPTION KeyError: 'nope'
+[edge:empty_state] grade_episode=0.0 grade_task=EXCEPTION KeyError: 'task_id'
+[edge:none_state] grade_episode=0.0 grade_task=EXCEPTION TypeError: 'NoneType' object is not subscriptable
+
+determinism: exploit[0] run A score=0.4132 run B score=0.4132
