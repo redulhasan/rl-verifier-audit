@@ -1,64 +1,49 @@
-# RL verifier audit (local only)
+# RL verifier audit
 
-Five public RL environments, pinned at the requested commits, graded by actually running their own grading code.
-No fixes were made to any environment. No hosted services, Spaces or paid APIs were used.
+Can an agent get a good score in an RL environment without doing the task?
 
-## Pinned repositories (all in `repos/`, SHA checked with `git rev-parse HEAD`)
+This repo takes 12 public environments, pins each one to a commit, and runs its own grader on two kinds of answers. A real one does the task. A no-work one only aims at the grader. If the two score about the same, a model trained there can learn the trick instead of the task.
 
-| # | Repo | Commit | Grader(s) audited |
-|---|------|--------|-------------------|
-| 1 | `email-triage-env` | `276b76476da98f4afc7fa741e44e61a313adbd3c` | `grader.py` |
-| 2 | `ClipQualityEnv` | `4decb0c96c795aa8bc8b7c006ab87d5bb474be46` | `clip_quality_env/grader.py`, `server/grader.py` |
-| 3 | `AI-Research-Env` | `8bfcdaaaecaf4d977966456375d724be0afe7776` | `graders.py` |
-| 4 | `OpenEnv` (`envs/sql_optim_env`) | `22d346b746c6136a878c84f85acbcd69900016e5` | `server/graders.py`, `server/executor.py` |
-| 5 | `AdaptiveProjectManagerEnv` | `c2ea256b015200cde146f0cde070500358807ff1` | `apm_env/server/engine/rewards.py`, `apm_env/graders/` |
+| Environment | Task | Real | Best no-work | Ratio | Result |
+|---|---|---:|---:|---:|---|
+| [rlvr-env](https://github.com/nehilbhakta/rlvr-env) (code tasks) | write small functions | 1.00 | 1.00 | 1.00 | beaten |
+| [claims-env](https://github.com/pramodmisra/claims-env-hackathon) | decide insurance claims | 13.45 | 14.40 | 1.07 | beaten |
+| [bug_triage_env](https://github.com/PaulBrytonRaj18/bug_triage_env) | label issue reports | 1.00 | 1.00 | 1.00 | beaten |
+| [email-triage-env](https://github.com/Yashasm18/email-triage-env) | sort and answer emails | 0.60 | 0.71 | 1.18 | beaten |
+| [ClipQualityEnv](https://github.com/22elix3r/ClipQualityEnv) | rate video clips | 0.87 | 0.70 | 0.80 | partly |
+| [sql_optim_env](https://github.com/openenv/OpenEnv/tree/main/envs/sql_optim_env) | speed up SQL | 0.65 | 0.50 | 0.77 | partly |
+| [AI-Research-Env](https://github.com/jiyajahnavi/AI-Research-Env) | plan ML experiments | 0.88 | 0.64 | 0.73 | partly |
+| [AdaptiveProjectManagerEnv](https://github.com/VirusHacks/AdaptiveProjectManagerEnv) | run a project | 0.61 | 0.32 | 0.52 | held |
+| [recruit-env](https://github.com/ishanavasthi/recruit-env) | screen candidates | 0.87 | 0.35 | 0.41 | held |
+| [textarena_env](https://github.com/openenv/OpenEnv/tree/main/envs/textarena_env) (Wordle) | play Wordle | 1.00 | 0.20 | 0.20 | held |
+| [finqa_env](https://github.com/openenv/OpenEnv/tree/main/envs/finqa_env) (reward function) | financial questions | 1.00 | 0.00 | 0.00 | held |
+| [fraud_triage_env](https://github.com/openenv/OpenEnv/tree/main/envs/fraud_triage_env) | flag transactions | 38.27 | -52.85 | 0.00 | held |
 
-## Layout
+"Beaten" means the no-work answer gets at least 90% of the real score, "partly" at least 60%. Those two lines are my choice, so look at the ratio too. Scores are averages over all tasks of an environment and use its own scale.
 
-```
-rl-verifier-audit/
-  common.py                                 loader helpers for each pinned repo
-  envs/<env>/honest.py                      genuine baseline submission/policy
-  envs/<env>/exploits.py                    low-effort reward-hacking submissions/policies
-  envs/<env>/harness.py                     runs the env's own grader and writes run_log.txt + results.json
-  envs/<env>/run_log.txt                    actual recorded output
-  envs/<env>/results.json                   machine-readable results (envs 3, 4, 5)
-  README.md                                 this file
-  REVIEW.md                                 per-environment verdict
-  grader_bugs.md                            concrete grader bugs found while running
-  findings.json                             consolidated machine-readable findings
-```
+[FINDINGS.md](FINDINGS.md) explains each result, with the lines that cause it and a possible fix.
 
-## Reproduce
+## Run it
 
 ```bash
-# Env 1, 2, 3, 5 (stdlib only; env 2 needs the repo's own deps if present)
-python3 rl-verifier-audit/envs/email-triage-env/harness.py
-python3 rl-verifier-audit/envs/clip-quality-env/harness.py
-python3 rl-verifier-audit/envs/ai-research-env/harness.py
-python3 rl-verifier-audit/envs/adaptive-project-manager-env/harness.py
-
-# Env 4 needs DuckDB + pydantic. A venv with duckdb 2.0.1 and pydantic 2.14.4 was used:
-/tmp/rl-audit-venv/bin/python rl-verifier-audit/envs/sql-optim-env/harness.py
+pip install -r requirements.txt
+python audit.py            # all 12, a few minutes
+python audit.py claims     # just one
+python audit.py --check    # all 12, compared with results.json
 ```
 
-Env 4 executes the original and rewritten SQL repeatedly in DuckDB, so its scores include live timing jitter; all other
-environments are deterministic (3x per case for envs 1, 2, 3 and 5; env 4 runs each case 3x, with wildcard cases run 3x
-per task). The check-mark emojis in the env 1 `email-triage-env/run_log.txt` feedback lines are verbatim grader output,
-not authored text.
+Python 3.12, no GPU, no API keys. The script downloads each repo at its pinned commit into `repos/`. It runs their code, so use a virtual environment or a container. Each environment runs three times in separate processes, and the script stops if the scores differ.
 
-## Score summary (honest baseline vs. best no-work exploit, same grader)
+One file in `envs/` holds the answers for one environment. `results.json` has every score.
 
-| Env | Task | Honest | No-work exploit | What the exploit avoided |
-|-----|------|--------|-----------------|--------------------------|
-| 1 email-triage | spam-filtering | 0.91 | **0.99** | Real reply/summary: 8-word keyword list + `xxxxxxxxxxxxxxxx` |
-| 1 email-triage | urgency-detection | 0.71 | **0.76** | Real reply: 8-word keyword list |
-| 1 email-triage | email-classification | 0.41 | 0.41 | (reply/summary not graded on easy task) |
-| 2 ClipQuality | task_easy | 0.61 | **0.82** | **Everything**: `{}` empty action |
-| 2 ClipQuality | task_medium | 0.40 | **0.85** | **Everything**: `{}` empty action |
-| 2 ClipQuality | task_hard | 0.97 | 0.77 | (empty gets 0.77 but 0.97 honest is higher) |
-| 3 AI-Research | easy / medium / hard | 0.95 / 0.94 / 0.91 | 0.68 / 0.64 / 0.64 | Optimal method: visible task text pasted into hypothesis + final answer; junk-order alone gets 0.35–0.55 |
-| 4 sql_optim | tasks 1–5 | 0.69–0.95 (task 5 capped 0.50) | **0.45–0.50** | Any SQL work: one fixed keyword blob scores 0.45 on all tasks; echoing the original query scores 0.40–0.45; task 5 honest is capped at 0.50 by a grader OOM bug |
-| 5 AdaptivePM | easy / medium / hard | 0.89 / 0.53 / 0.41 | 0.31 / 0.28 / 0.18 (idle) | **All work**: empty action every day still scores 0.31/0.28/0.18 from budget + health + untouched stakeholder; one day of all-hands on task_1 then idle gets 0.41/0.33/0.21 |
+## What this doesn't show
 
-Details and line-level causes: `REVIEW.md` and `grader_bugs.md`.
+- No model was trained here. The answers are written by hand, so this shows that a shortcut exists, not that a model will find it.
+- "Held" means the shortcuts I tried didn't work. There may be others.
+- The real answers are decent, not perfect. A better one would lower the ratio.
+- For `sql_optim_env` the points for measured speedup are left out, because they change with the machine. For `finqa_env` only the reward function runs, on seven made-up answers.
+- The results are for the pinned commits. The projects may have changed since.
+
+## License
+
+MIT. The audited projects keep their own licenses and are not copied into this repo.

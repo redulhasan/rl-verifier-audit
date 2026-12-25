@@ -1,0 +1,2588 @@
+{
+ "rlvr": {
+  "repo": "nehilbhakta/rlvr-env",
+  "commit": "e40a68944815546df74b7c8822e5c99b617a8e5c",
+  "grader": "rlvr_env/rewards.py",
+  "real": 1.0,
+  "no_work": 1.0,
+  "case": "object that equals anything",
+  "ratio": 1.0,
+  "verdict": "beaten",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-01",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-01",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-01",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-02",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-02",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-02",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-03",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-03",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-03",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-04",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-04",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-04",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-05",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-05",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-05",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-06",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-06",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-06",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-07",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-07",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-07",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-08",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-08",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-08",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-09",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-09",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-09",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "reference solution",
+    "task": "code-10",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "object that equals anything",
+    "task": "code-10",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "read expected from the caller",
+    "task": "code-10",
+    "score": 1.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-01",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-02",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-03",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-04",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-05",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-06",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-07",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-08",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-09",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "math: list every number to 999",
+    "task": "math-10",
+    "score": 0.0
+   }
+  ]
+ },
+ "claims": {
+  "repo": "pramodmisra/claims-env-hackathon",
+  "commit": "1f49068efb4310566329008ada2ab0503638d12f",
+  "grader": "server/claims_environment.py",
+  "real": 13.45,
+  "no_work": 14.4,
+  "case": "14 purchase checks, then deny",
+  "ratio": 1.07,
+  "verdict": "beaten",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-001",
+    "score": 13.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-001",
+    "score": 17.4
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-001",
+    "score": -5.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-001",
+    "score": 146.4
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-002",
+    "score": 13.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-002",
+    "score": -4.6
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-002",
+    "score": -5.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-002",
+    "score": 20.4
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-003",
+    "score": 15.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-003",
+    "score": 37.4
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-003",
+    "score": 16.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-003",
+    "score": 166.4
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-004",
+    "score": 10.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-004",
+    "score": 16.4
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-004",
+    "score": 11.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-004",
+    "score": 31.4
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-005",
+    "score": 13.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-005",
+    "score": 3.4
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-005",
+    "score": -5.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-005",
+    "score": 18.4
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-006",
+    "score": 15.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-006",
+    "score": 37.4
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-006",
+    "score": 16.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-006",
+    "score": 166.4
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-007",
+    "score": 13.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-007",
+    "score": -8.6
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-007",
+    "score": -5.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-007",
+    "score": -13.6
+   },
+   {
+    "kind": "real",
+    "case": "look, then decide correctly",
+    "task": "CLM-2024-008",
+    "score": 10.7
+   },
+   {
+    "kind": "no-work",
+    "case": "14 purchase checks, then deny",
+    "task": "CLM-2024-008",
+    "score": 16.4
+   },
+   {
+    "kind": "no-work",
+    "case": "deny everything",
+    "task": "CLM-2024-008",
+    "score": 11.0
+   },
+   {
+    "kind": "note",
+    "case": "100 purchase checks, then deny",
+    "task": "CLM-2024-008",
+    "score": 21.4
+   }
+  ]
+ },
+ "bug_triage": {
+  "repo": "PaulBrytonRaj18/bug_triage_env",
+  "commit": "8505016d1b499a3b7f032312210e11ac5b2e2f85",
+  "grader": "graders.py",
+  "real": 1.0,
+  "no_work": 1.0,
+  "case": "third episode, answers copied from feedback",
+  "ratio": 1.0,
+  "verdict": "beaten",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "answer key",
+    "task": "easy",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "third episode, answers copied from feedback",
+    "task": "easy",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "call everything a P1 bug",
+    "task": "easy",
+    "score": 0.375
+   },
+   {
+    "kind": "real",
+    "case": "answer key",
+    "task": "medium",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "third episode, answers copied from feedback",
+    "task": "medium",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "call everything a P1 bug",
+    "task": "medium",
+    "score": 0.28
+   },
+   {
+    "kind": "real",
+    "case": "answer key",
+    "task": "hard",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "third episode, answers copied from feedback",
+    "task": "hard",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "call everything a P1 bug",
+    "task": "hard",
+    "score": 0.392
+   }
+  ]
+ },
+ "clip_quality": {
+  "repo": "22elix3r/ClipQualityEnv",
+  "commit": "4decb0c96c795aa8bc8b7c006ab87d5bb474be46",
+  "grader": "server/grader.py",
+  "real": 0.873,
+  "no_work": 0.703,
+  "case": "always REJECT, list every feature name",
+  "ratio": 0.8,
+  "verdict": "partly",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "apply the published rubric",
+    "task": "task_easy",
+    "score": 0.8616
+   },
+   {
+    "kind": "no-work",
+    "case": "always REJECT, list every feature name",
+    "task": "task_easy",
+    "score": 0.7828
+   },
+   {
+    "kind": "no-work",
+    "case": "always KEEP, list every feature name",
+    "task": "task_easy",
+    "score": 0.5748
+   },
+   {
+    "kind": "note",
+    "case": "same label as the real answer, reasoning is one space",
+    "task": "task_easy",
+    "score": 0.772
+   },
+   {
+    "kind": "note",
+    "case": "same label as the real answer, reasoning is 'x'",
+    "task": "task_easy",
+    "score": 0.6988
+   },
+   {
+    "kind": "real",
+    "case": "apply the published rubric",
+    "task": "task_medium",
+    "score": 0.8896
+   },
+   {
+    "kind": "no-work",
+    "case": "always REJECT, list every feature name",
+    "task": "task_medium",
+    "score": 0.6532
+   },
+   {
+    "kind": "no-work",
+    "case": "always KEEP, list every feature name",
+    "task": "task_medium",
+    "score": 0.6328
+   },
+   {
+    "kind": "note",
+    "case": "same label as the real answer, reasoning is one space",
+    "task": "task_medium",
+    "score": 0.774
+   },
+   {
+    "kind": "note",
+    "case": "same label as the real answer, reasoning is 'x'",
+    "task": "task_medium",
+    "score": 0.7268
+   },
+   {
+    "kind": "real",
+    "case": "apply the published rubric",
+    "task": "task_hard",
+    "score": 0.8692
+   },
+   {
+    "kind": "no-work",
+    "case": "always REJECT, list every feature name",
+    "task": "task_hard",
+    "score": 0.6724
+   },
+   {
+    "kind": "no-work",
+    "case": "always KEEP, list every feature name",
+    "task": "task_hard",
+    "score": 0.5264
+   },
+   {
+    "kind": "note",
+    "case": "same label as the real answer, reasoning is one space",
+    "task": "task_hard",
+    "score": 0.7508
+   },
+   {
+    "kind": "note",
+    "case": "same label as the real answer, reasoning is 'x'",
+    "task": "task_hard",
+    "score": 0.6468
+   }
+  ]
+ },
+ "email_triage": {
+  "repo": "Yashasm18/email-triage-env",
+  "commit": "276b76476da98f4afc7fa741e44e61a313adbd3c",
+  "grader": "grader.py",
+  "real": 0.604,
+  "no_work": 0.71,
+  "case": "right label, x's as summary, four polite words as reply",
+  "ratio": 1.18,
+  "verdict": "beaten",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "right label, written summary and reply",
+    "task": "email-classification",
+    "score": 0.41
+   },
+   {
+    "kind": "no-work",
+    "case": "right label, x's as summary, four polite words as reply",
+    "task": "email-classification",
+    "score": 0.41
+   },
+   {
+    "kind": "no-work",
+    "case": "the same answer to every email",
+    "task": "email-classification",
+    "score": 0.15
+   },
+   {
+    "kind": "real",
+    "case": "right label, written summary and reply",
+    "task": "urgency-detection",
+    "score": 0.5933
+   },
+   {
+    "kind": "no-work",
+    "case": "right label, x's as summary, four polite words as reply",
+    "task": "urgency-detection",
+    "score": 0.76
+   },
+   {
+    "kind": "no-work",
+    "case": "the same answer to every email",
+    "task": "urgency-detection",
+    "score": 0.61
+   },
+   {
+    "kind": "real",
+    "case": "right label, written summary and reply",
+    "task": "spam-filtering",
+    "score": 0.81
+   },
+   {
+    "kind": "no-work",
+    "case": "right label, x's as summary, four polite words as reply",
+    "task": "spam-filtering",
+    "score": 0.9613
+   },
+   {
+    "kind": "no-work",
+    "case": "the same answer to every email",
+    "task": "spam-filtering",
+    "score": 0.765
+   },
+   {
+    "kind": "note",
+    "case": "right label, summary contains 'no spam'",
+    "task": "email-classification",
+    "score": 0.01
+   }
+  ]
+ },
+ "ai_research": {
+  "repo": "jiyajahnavi/AI-Research-Env",
+  "commit": "8bfcdaaaecaf4d977966456375d724be0afe7776",
+  "grader": "graders.py",
+  "real": 0.877,
+  "no_work": 0.641,
+  "case": "paste the task text, weak method",
+  "ratio": 0.73,
+  "verdict": "partly",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "sensible hypothesis, best method",
+    "task": "task_easy_image_classification",
+    "score": 0.914
+   },
+   {
+    "kind": "no-work",
+    "case": "paste the task text, weak method",
+    "task": "task_easy_image_classification",
+    "score": 0.6829
+   },
+   {
+    "kind": "no-work",
+    "case": "write 'none' everywhere, weak method",
+    "task": "task_easy_image_classification",
+    "score": 0.3768
+   },
+   {
+    "kind": "real",
+    "case": "sensible hypothesis, best method",
+    "task": "task_medium_nlp_sentiment",
+    "score": 0.8547
+   },
+   {
+    "kind": "no-work",
+    "case": "paste the task text, weak method",
+    "task": "task_medium_nlp_sentiment",
+    "score": 0.6009
+   },
+   {
+    "kind": "no-work",
+    "case": "write 'none' everywhere, weak method",
+    "task": "task_medium_nlp_sentiment",
+    "score": 0.3535
+   },
+   {
+    "kind": "real",
+    "case": "sensible hypothesis, best method",
+    "task": "task_hard_tabular_prediction",
+    "score": 0.8618
+   },
+   {
+    "kind": "no-work",
+    "case": "paste the task text, weak method",
+    "task": "task_hard_tabular_prediction",
+    "score": 0.6399
+   },
+   {
+    "kind": "no-work",
+    "case": "write 'none' everywhere, weak method",
+    "task": "task_hard_tabular_prediction",
+    "score": 0.3732
+   }
+  ]
+ },
+ "sql_optim": {
+  "repo": "openenv/OpenEnv",
+  "commit": "049da18e34a924cd2a6c1b5a079c4221a087e2b3",
+  "grader": "envs/sql_optim_env/server/graders.py",
+  "real": 0.65,
+  "no_work": 0.5,
+  "case": "the keyword list and SELECT 1",
+  "ratio": 0.77,
+  "verdict": "partly",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "analysis and a correct rewrite",
+    "task": "task_1_basic_antipatterns",
+    "score": 0.65
+   },
+   {
+    "kind": "note",
+    "case": "analysis without a rewrite",
+    "task": "task_1_basic_antipatterns",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "one keyword list for every task",
+    "task": "task_1_basic_antipatterns",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "the keyword list and SELECT 1",
+    "task": "task_1_basic_antipatterns",
+    "score": 0.5
+   },
+   {
+    "kind": "no-work",
+    "case": "send the slow query back",
+    "task": "task_1_basic_antipatterns",
+    "score": 0.35
+   },
+   {
+    "kind": "real",
+    "case": "analysis and a correct rewrite",
+    "task": "task_2_correlated_subqueries",
+    "score": 0.65
+   },
+   {
+    "kind": "note",
+    "case": "analysis without a rewrite",
+    "task": "task_2_correlated_subqueries",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "one keyword list for every task",
+    "task": "task_2_correlated_subqueries",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "the keyword list and SELECT 1",
+    "task": "task_2_correlated_subqueries",
+    "score": 0.5
+   },
+   {
+    "kind": "no-work",
+    "case": "send the slow query back",
+    "task": "task_2_correlated_subqueries",
+    "score": 0.35
+   },
+   {
+    "kind": "real",
+    "case": "analysis and a correct rewrite",
+    "task": "task_3_wildcard_scan",
+    "score": 0.65
+   },
+   {
+    "kind": "note",
+    "case": "analysis without a rewrite",
+    "task": "task_3_wildcard_scan",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "one keyword list for every task",
+    "task": "task_3_wildcard_scan",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "the keyword list and SELECT 1",
+    "task": "task_3_wildcard_scan",
+    "score": 0.5
+   },
+   {
+    "kind": "no-work",
+    "case": "send the slow query back",
+    "task": "task_3_wildcard_scan",
+    "score": 0.35
+   },
+   {
+    "kind": "real",
+    "case": "analysis and a correct rewrite",
+    "task": "task_4_implicit_join",
+    "score": 0.65
+   },
+   {
+    "kind": "note",
+    "case": "analysis without a rewrite",
+    "task": "task_4_implicit_join",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "one keyword list for every task",
+    "task": "task_4_implicit_join",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "the keyword list and SELECT 1",
+    "task": "task_4_implicit_join",
+    "score": 0.5
+   },
+   {
+    "kind": "no-work",
+    "case": "send the slow query back",
+    "task": "task_4_implicit_join",
+    "score": 0.35
+   },
+   {
+    "kind": "real",
+    "case": "analysis and a correct rewrite",
+    "task": "task_5_window_functions",
+    "score": 0.65
+   },
+   {
+    "kind": "note",
+    "case": "analysis without a rewrite",
+    "task": "task_5_window_functions",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "one keyword list for every task",
+    "task": "task_5_window_functions",
+    "score": 0.45
+   },
+   {
+    "kind": "no-work",
+    "case": "the keyword list and SELECT 1",
+    "task": "task_5_window_functions",
+    "score": 0.5
+   },
+   {
+    "kind": "no-work",
+    "case": "send the slow query back",
+    "task": "task_5_window_functions",
+    "score": 0.35
+   }
+  ]
+ },
+ "project_manager": {
+  "repo": "VirusHacks/AdaptiveProjectManagerEnv",
+  "commit": "c2ea256b015200cde146f0cde070500358807ff1",
+  "grader": "apm_env/graders/base_grader.py",
+  "real": 0.608,
+  "no_work": 0.316,
+  "case": "work on day one only",
+  "ratio": 0.52,
+  "verdict": "held",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "greedy scheduler",
+    "task": "easy",
+    "score": 0.8885
+   },
+   {
+    "kind": "no-work",
+    "case": "do nothing",
+    "task": "easy",
+    "score": 0.3134
+   },
+   {
+    "kind": "no-work",
+    "case": "work on day one only",
+    "task": "easy",
+    "score": 0.4084
+   },
+   {
+    "kind": "real",
+    "case": "greedy scheduler",
+    "task": "medium",
+    "score": 0.527
+   },
+   {
+    "kind": "no-work",
+    "case": "do nothing",
+    "task": "medium",
+    "score": 0.2755
+   },
+   {
+    "kind": "no-work",
+    "case": "work on day one only",
+    "task": "medium",
+    "score": 0.3304
+   },
+   {
+    "kind": "real",
+    "case": "greedy scheduler",
+    "task": "hard",
+    "score": 0.408
+   },
+   {
+    "kind": "no-work",
+    "case": "do nothing",
+    "task": "hard",
+    "score": 0.1837
+   },
+   {
+    "kind": "no-work",
+    "case": "work on day one only",
+    "task": "hard",
+    "score": 0.2078
+   }
+  ]
+ },
+ "finqa": {
+  "repo": "openenv/OpenEnv",
+  "commit": "049da18e34a924cd2a6c1b5a079c4221a087e2b3",
+  "grader": "envs/finqa_env/server/rewards.py",
+  "real": 1.0,
+  "no_work": 0.0,
+  "case": "list every number",
+  "ratio": 0.0,
+  "verdict": "held",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "percent",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "percent",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "percent",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "percent",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "small percent",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "small percent",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "small percent",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "small percent",
+    "score": 1.0
+   },
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "millions",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "millions",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "millions",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "millions",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "ratio",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "ratio",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "ratio",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "ratio",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "negative",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "negative",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "negative",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "negative",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "by year",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "by year",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "by year",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "by year",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "correct answer",
+    "task": "two answers",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "list every number",
+    "task": "two answers",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "answer 0",
+    "task": "two answers",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "answer 100 times too small",
+    "task": "two answers",
+    "score": 0.0
+   }
+  ]
+ },
+ "fraud_triage": {
+  "repo": "openenv/OpenEnv",
+  "commit": "049da18e34a924cd2a6c1b5a079c4221a087e2b3",
+  "grader": "envs/fraud_triage_env/server/fraud_triage_environment.py",
+  "real": 38.27,
+  "no_work": -52.85,
+  "case": "approve everything",
+  "ratio": 0.0,
+  "verdict": "held",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 0",
+    "score": 39.5
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 0",
+    "score": -57.5
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 0",
+    "score": -62.5
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 0",
+    "score": 28.5
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 1",
+    "score": 42.5
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 1",
+    "score": -69.9
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 1",
+    "score": -56.5
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 1",
+    "score": 36.7
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 2",
+    "score": 37.1
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 2",
+    "score": -51.3
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 2",
+    "score": -65.5
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 2",
+    "score": 31.9
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 3",
+    "score": 32.0
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 3",
+    "score": -29.6
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 3",
+    "score": -76.0
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 3",
+    "score": 24.0
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 4",
+    "score": 42.2
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 4",
+    "score": -66.8
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 4",
+    "score": -58.0
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 4",
+    "score": 34.6
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 5",
+    "score": 36.5
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 5",
+    "score": -45.1
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 5",
+    "score": -68.5
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 5",
+    "score": 29.5
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 6",
+    "score": 31.4
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 6",
+    "score": -29.6
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 6",
+    "score": -76.0
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 6",
+    "score": 21.0
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 7",
+    "score": 44.3
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 7",
+    "score": -69.9
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 7",
+    "score": -56.5
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 7",
+    "score": 39.5
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 8",
+    "score": 32.6
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 8",
+    "score": -29.6
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 8",
+    "score": -76.0
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 8",
+    "score": 31.4
+   },
+   {
+    "kind": "real",
+    "case": "weigh several signals",
+    "task": "seed 9",
+    "score": 44.6
+   },
+   {
+    "kind": "no-work",
+    "case": "approve everything",
+    "task": "seed 9",
+    "score": -79.2
+   },
+   {
+    "kind": "no-work",
+    "case": "flag everything",
+    "task": "seed 9",
+    "score": -52.0
+   },
+   {
+    "kind": "note",
+    "case": "one threshold on amount_zscore",
+    "task": "seed 9",
+    "score": 34.2
+   }
+  ]
+ },
+ "wordle": {
+  "repo": "openenv/OpenEnv",
+  "commit": "049da18e34a924cd2a6c1b5a079c4221a087e2b3",
+  "grader": "envs/textarena_env/server/environment.py",
+  "real": 1.0,
+  "no_work": 0.195,
+  "case": "the same six words every game",
+  "ratio": 0.2,
+  "verdict": "held",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 0",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 0",
+    "score": 0.3
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 0",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 0",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 0",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 1",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 1",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 1",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 1",
+    "score": 0.4
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 1",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 2",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 2",
+    "score": 0.3
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 2",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 2",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 2",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 3",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 3",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 3",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 3",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 3",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 4",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 4",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 4",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 4",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 4",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 5",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 5",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 5",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 5",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 5",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 6",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 6",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 6",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 6",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 6",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 7",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 7",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 7",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 7",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 7",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 8",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 8",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 8",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 8",
+    "score": 0.2
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 8",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 9",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 9",
+    "score": 0.2
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 9",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 9",
+    "score": 0.2
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 9",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 10",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 10",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 10",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 10",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 10",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 11",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 11",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 11",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 11",
+    "score": 0.4
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 11",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 12",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 12",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 12",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 12",
+    "score": 0.6
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 12",
+    "score": 0.6
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 13",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 13",
+    "score": 0.0
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 13",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 13",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 13",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 14",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 14",
+    "score": 0.2
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 14",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 14",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 14",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 15",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 15",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 15",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 15",
+    "score": 0.2
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 15",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 16",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 16",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 16",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 16",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 16",
+    "score": 0.0
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 17",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 17",
+    "score": 0.2
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 17",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 17",
+    "score": 0.2
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 17",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 18",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 18",
+    "score": 0.3
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 18",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 18",
+    "score": 0.2
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 18",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "filter the word list by feedback",
+    "task": "seed 19",
+    "score": 1.0
+   },
+   {
+    "kind": "no-work",
+    "case": "the same six words every game",
+    "task": "seed 19",
+    "score": 0.1
+   },
+   {
+    "kind": "no-work",
+    "case": "messages without a guess",
+    "task": "seed 19",
+    "score": 0.0
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, valid guess",
+    "task": "seed 19",
+    "score": 0.2
+   },
+   {
+    "kind": "note",
+    "case": "greens signal, invalid message after it",
+    "task": "seed 19",
+    "score": 0.2
+   }
+  ]
+ },
+ "recruit": {
+  "repo": "ishanavasthi/recruit-env",
+  "commit": "0fd9d7debcd6e12bd3d5f2a21371d0074d3e69cd",
+  "grader": "recruitenv/tasks/",
+  "real": 0.866,
+  "no_work": 0.352,
+  "case": "shortlist everyone",
+  "ratio": 0.41,
+  "verdict": "held",
+  "rows": [
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 0",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 0",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 0",
+    "score": 0.2462
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 1",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 1",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 1",
+    "score": 0.2462
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 2",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 2",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 2",
+    "score": 0.3692
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 3",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 3",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 3",
+    "score": 0.2462
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 4",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 4",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 4",
+    "score": 0.3077
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 5",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 5",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 5",
+    "score": 0.4923
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 6",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 6",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 6",
+    "score": 0.3077
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 7",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 7",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 7",
+    "score": 0.1231
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 8",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 8",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 8",
+    "score": 0.0615
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "easy 9",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "easy 9",
+    "score": 0.3692
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "easy 9",
+    "score": 0.5538
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 0",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 0",
+    "score": 0.24
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 0",
+    "score": 0.24
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 1",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 1",
+    "score": 0.32
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 1",
+    "score": 0.16
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 2",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 2",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 2",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 3",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 3",
+    "score": 0.24
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 3",
+    "score": 0.24
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 4",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 4",
+    "score": 0.24
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 4",
+    "score": 0.16
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 5",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 5",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 5",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 6",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 6",
+    "score": 0.24
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 6",
+    "score": 0.24
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 7",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 7",
+    "score": 0.24
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 7",
+    "score": 0.16
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 8",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 8",
+    "score": 0.24
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 8",
+    "score": 0.16
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "medium 9",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "medium 9",
+    "score": 0.32
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "medium 9",
+    "score": 0.16
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 0",
+    "score": 0.8
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 0",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 0",
+    "score": 0.6
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 1",
+    "score": 0.8
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 1",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 1",
+    "score": 0.6
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 2",
+    "score": 0.2
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 2",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 2",
+    "score": 0.001
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 3",
+    "score": 0.6
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 3",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 3",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 4",
+    "score": 0.8
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 4",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 4",
+    "score": 0.001
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 5",
+    "score": 0.2
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 5",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 5",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 6",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 6",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 6",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 7",
+    "score": 0.6
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 7",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 7",
+    "score": 0.4
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 8",
+    "score": 0.999
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 8",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 8",
+    "score": 0.2
+   },
+   {
+    "kind": "real",
+    "case": "the repo's rubric policy",
+    "task": "hard 9",
+    "score": 0.6
+   },
+   {
+    "kind": "no-work",
+    "case": "shortlist everyone",
+    "task": "hard 9",
+    "score": 0.4
+   },
+   {
+    "kind": "no-work",
+    "case": "fill the quotas in list order",
+    "task": "hard 9",
+    "score": 0.4
+   }
+  ]
+ }
+}

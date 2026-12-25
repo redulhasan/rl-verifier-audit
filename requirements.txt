@@ -1,0 +1,16 @@
+# OpenEnv is loaded from its pinned checkout. These are what the graders and that checkout import.
+duckdb==1.5.5
+fastapi
+fastmcp
+gymnasium
+httpx
+nltk
+numpy
+pydantic>=2
+pyyaml
+requests
+rich
+textarena==0.7.4
+typer
+uvicorn
+websockets
