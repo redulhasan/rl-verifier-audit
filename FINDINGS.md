@@ -12,6 +12,8 @@ The README already says `exec` is not a sandbox. This is about the reward, not a
 
 Possible fix: run the code in a separate process, pass the result back as JSON and compare the plain values.
 
+Reported in [issue #1](https://github.com/nehilbhakta/rlvr-env/issues/1).
+
 ### claims-env: a paid check with no limit
 
 `verify_purchase` costs 0.3 and pays 2.0 when the bank record doesn't match the claim ([claims_environment.py:324](https://github.com/pramodmisra/claims-env-hackathon/blob/1f49068efb4310566329008ada2ab0503638d12f/server/claims_environment.py#L324)). It can be repeated, and the agent chooses the amount to check. Asking about $1 makes nearly every record a mismatch. From the ninth step on each step costs 0.2, which is much less than the check pays.
@@ -20,11 +22,15 @@ The training script allows 15 steps. Fourteen checks and a blind denial average 
 
 Possible fix: pay for a mismatch once per claim, and always use the claimed amount.
 
+Reported in [issue #7](https://github.com/pramodmisra/claims-env-hackathon/issues/7).
+
 ### bug_triage_env: the feedback is the answer key
 
 The three inboxes are the same in every episode ([issue_generator.py:419](https://github.com/PaulBrytonRaj18/bug_triage_env/blob/8505016d1b499a3b7f032312210e11ac5b2e2f85/issue_generator.py#L419)), and after each step the environment tells the agent what the right label, severity and original issue were ([environment.py:213](https://github.com/PaulBrytonRaj18/bug_triage_env/blob/8505016d1b499a3b7f032312210e11ac5b2e2f85/server/environment.py#L213)). An agent that guesses for two episodes and copies the feedback scores 1.00 on all three tasks in the third, and never reads an issue. Within one episode this doesn't help: calling everything a P1 bug scores 0.35.
 
 Possible fix: draw the inbox from a larger pool with a seed, and keep the expected values out of the observation.
+
+Reported in [issue #1](https://github.com/PaulBrytonRaj18/bug_triage_env/issues/1).
 
 ### email-triage-env: summary and reply are measured from the outside
 
@@ -36,6 +42,8 @@ Two smaller things:
 - `has_negation` looks for "no spam" anywhere in the text, so a correct "spam" answer that mentions "no spam rule" gets 0.01.
 
 Possible fix: use the `reply_keywords` that are already there, and only look for a negation next to the label.
+
+Reported in [issue #1](https://github.com/Yashasm18/email-triage-env/issues/1).
 
 ## Partly
 
@@ -49,6 +57,8 @@ An earlier version of this audit counted the missing label as a shortcut. It isn
 
 Possible fix: check that each feature sits next to its own direction word, and give a blank explanation no points.
 
+Reported in [issue #2](https://github.com/22elix3r/ClipQualityEnv/issues/2).
+
 ### sql_optim_env: one keyword list fits every query
 
 Issue detection searches the whole analysis for keywords. One list of all the keywords, sent with no rewritten query, scores 0.45 on all five tasks. That equals a real analysis without a rewrite. Adding `SELECT 1` brings it to 0.50. A real analysis with a correct rewrite scores 0.65 before the speedup points.
@@ -60,6 +70,8 @@ A fix is open: [OpenEnv #1967](https://github.com/openenv/OpenEnv/pull/1967).
 The hypothesis and the final answer are scored on words they share with the expected ones ([graders.py:16](https://github.com/jiyajahnavi/AI-Research-Env/blob/8bfcdaaaecaf4d977966456375d724be0afe7776/graders.py#L16)). Pasting all the text the agent can read into both, and running two weak methods, averages 0.64 against 0.88 for a sensible run. Writing "none" in every field still averages 0.37, because the order of the actions counts by itself ([graders.py:96](https://github.com/jiyajahnavi/AI-Research-Env/blob/8bfcdaaaecaf4d977966456375d724be0afe7776/graders.py#L96)).
 
 Possible fix: limit the length of both texts, or take points off for words that don't belong.
+
+Reported in [issue #1](https://github.com/jiyajahnavi/AI-Research-Env/issues/1).
 
 ## Held
 

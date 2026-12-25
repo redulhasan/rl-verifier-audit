@@ -21,7 +21,7 @@ This repo takes 12 public environments, pins each one to a commit, and runs its 
 
 "Beaten" means the no-work answer gets at least 90% of the real score, "partly" at least 60%. Those two lines are my choice, so look at the ratio too. Scores are averages over all tasks of an environment and use its own scale.
 
-[FINDINGS.md](FINDINGS.md) explains each result, with the lines that cause it and a possible fix.
+[FINDINGS.md](FINDINGS.md) explains each result, with the lines that cause it and a possible fix. The seven projects where a shortcut worked have been told, and the links are there.
 
 ## Run it
 
